@@ -1,4 +1,4 @@
-# Hi, I'm Victor Hugo Brandão 👋
+# Hi, I'm Victor Hugo de Castro Brandão 👋
 
 ### Finance | Data Analytics | Financial Technology
 
