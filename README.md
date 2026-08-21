@@ -60,7 +60,7 @@ Exploratory data analysis using Python and Pandas to transform raw business data
 
 ## 💼 Professional Background
 
-Before expanding my work into data and technology, I built my career in the **financial industry**, working primarily with investments and high-net-worth clients.
+My professional background was built in the financial industry, with 12+ years of experience across investments, financial products and high-net-worth client relationships. More recently, I have expanded this expertise into data analytics and technology.
 
 This background allows me to approach data not only from a technical perspective, but also from a **business and decision-making perspective**.
 
